@@ -1,0 +1,6 @@
+{
+  "name": "Graduation Thesis Management System",
+  "description": "A comprehensive system for managing graduation theses in the IT Department, including topics, registrations, progress reports, documentation, committees, defenses, and statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

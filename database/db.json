@@ -1,0 +1,1082 @@
+{
+  "roles": [
+    {
+      "id": 1,
+      "role_name": "admin",
+      "description": "Quản trị viên toàn hệ thống - Giáo vụ khoa"
+    },
+    {
+      "id": 2,
+      "role_name": "lecturer",
+      "description": "Giảng viên hướng dẫn, phản biện, thành viên hội đồng"
+    },
+    {
+      "id": 3,
+      "role_name": "student",
+      "description": "Sinh viên thực hiện đồ án tốt nghiệp"
+    },
+    {
+      "id": 4,
+      "role_name": "committee",
+      "description": "Thành viên hội đồng bảo vệ chuyên biệt"
+    }
+  ],
+  "academic_terms": [
+    {
+      "id": 1,
+      "term_name": "Học kỳ 1 - Năm học 2025-2026",
+      "start_date": "2025-09-01",
+      "end_date": "2026-01-15",
+      "status": "inactive"
+    },
+    {
+      "id": 2,
+      "term_name": "Học kỳ 2 - Năm học 2025-2026",
+      "start_date": "2026-02-01",
+      "end_date": "2026-06-30",
+      "status": "active"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2b$10$X5HXC8m7v89NR1B3ahOIp.gVZjK8DUq4S1GJ2wl0eODG2.xqjuTWC",
+      "email": "admin@dhhp.edu.vn",
+      "phone": "0912345678",
+      "full_name": "ThS. Nguyễn Vũ Xuân Kiên",
+      "role_id": 1,
+      "avatar": "default-avatar.png",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "username": "gv_nha",
+      "password": "$2b$10$iVchuDXIVPNUde7P7.mVd.7zDPoNZJlfZzhN/zCoauGBGU/5V4BwC",
+      "email": "annh@dhhp.edu.vn",
+      "phone": "0985732105",
+      "full_name": "Nguyễn Hà An",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T12:08:33.860Z"
+    },
+    {
+      "id": 3,
+      "username": "gv_dva",
+      "password": "$2b$10$TGFS4yYGfdBosMv4CzAGhuQYjq6RZKG.JswQqmE.MWi/.igkWJ8H.",
+      "email": "anhdv@dhhp.edu.vn",
+      "phone": "0912847186",
+      "full_name": "Đào Việt Anh",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T12:10:05.289Z"
+    },
+    {
+      "id": 4,
+      "username": "gv_dqa",
+      "password": "$2b$10$/vDP.3gZL5kEgm5AUr2ntu17PiqX1Ic6z/qjO4/qBArU/FbGgH2IW",
+      "email": "anhqd@dhhp.edu.vn",
+      "phone": "0904077676",
+      "full_name": "Đỗ Quỳnh Anh",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T12:11:42.253Z"
+    },
+    {
+      "id": 5,
+      "username": "gv_ltpa",
+      "password": "$2b$10$pGl/n/ZVw0KaJEZtNI96setk9MLCmnpzhyWyA3q9Ypm2uieXIO8cW",
+      "email": "anhltp@dhhp.edu.vn",
+      "phone": "0932139339",
+      "full_name": "Lê Thị Phương Anh",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T12:12:48.035Z"
+    },
+    {
+      "id": 6,
+      "username": "gv_hth",
+      "password": "$2b$10$HwYw6BLv2FhzC5qNff.r8.kOI3ufqSzQHdVYYTrNpCugLl8rzEHce",
+      "email": "hieuht@dhhp.edu.vn",
+      "phone": "0984403754",
+      "full_name": "Hoàng Trần Hiếu",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T12:14:12.058Z"
+    },
+    {
+      "id": 7,
+      "username": "gv_nmh",
+      "password": "$2b$10$7tfN4MRKUDORbTcVH3TYzuc.QUIBXYv8pM2REculJLModxgjoZ/uy",
+      "email": "hungnm@dhhp.edu.vn",
+      "phone": "0981269669",
+      "full_name": "Nguyễn Mạnh Hùng",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T12:15:27.983Z"
+    },
+    {
+      "id": 8,
+      "username": "gv_dth",
+      "password": "$2b$10$TqaEPEuMBnNCSA1vP0SboO4BO5yq9IzQq4MwRTV7V4xSmLkfVF3zO",
+      "email": "hungdt@dhhp.edu.vn",
+      "phone": "0904462345",
+      "full_name": "Đào Thị Hưng",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T12:17:08.600Z"
+    },
+    {
+      "id": 9,
+      "username": "gv_bth",
+      "password": "$2b$10$VX7iqGhOHt978oCclOw6xO3dVvpSbG4qiJat2gbf6uCQ7ItYN4/5q",
+      "email": "huongbt83@dhhp.edu.vn",
+      "phone": "0914456113",
+      "full_name": "Bùi Thị Hương",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:23:36.166Z"
+    },
+    {
+      "id": 10,
+      "username": "gv_tsdth",
+      "password": "$2b$10$1iVLzO49KvvwOaCCPxs0HOYNepvWoJzyCqDTEP2spTSd3DhbDjHOq",
+      "email": "huongdt83@dhhp.edu.vn",
+      "phone": "0963821282",
+      "full_name": "Đào Thị Hường",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:24:46.396Z"
+    },
+    {
+      "id": 11,
+      "username": "gv_tqh",
+      "password": "$2b$10$4sJhiMdly2/Xv9KBLVm5/uLuPod3Ax7JTVNSD2ivDthy19MjCfeNm",
+      "email": "huytq@dhhp.edu.vn",
+      "phone": "0903222059",
+      "full_name": "Trần Quang Huy",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:26:32.554Z"
+    },
+    {
+      "id": 12,
+      "username": "gv_nnk",
+      "password": "$2b$10$QaKvzpoQyyHf0a.IlLNCxuCEzfhFn3WYSzYlXNMySYqi.Tc6Y2HwG",
+      "email": "khuongnn@dhhp.edu.vn",
+      "phone": "0912221084",
+      "full_name": "Nguyễn Ngọc Khương",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:30:39.246Z"
+    },
+    {
+      "id": 13,
+      "username": "gv_hkl",
+      "password": "$2b$10$BeP3.Qe5fzcTIjKjd8JAyO9hiBWfj1QfEeRIWe.gZxZQvtqH996Ki",
+      "email": "lamhk@dhhp.edu.vn",
+      "phone": "0904371030",
+      "full_name": "Hà Khánh Lâm",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:36:38.011Z"
+    },
+    {
+      "id": 14,
+      "username": "gv_hvl",
+      "password": "$2b$10$uVvcEDTyng6IdMZOKNZcRenDKrNywx6oU/b0sazj79VVrsnCTk73y",
+      "email": "lamhv@dhhp.edu.vn",
+      "phone": "0936149738",
+      "full_name": "Hoàng Văn Lâm",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:38:21.440Z"
+    },
+    {
+      "id": 15,
+      "username": "gv_lanhnt",
+      "password": "$2b$10$/LtgfKtEK.Maw52CTCcRd.JKbGABGzqgsHRrJVH4PuBRIMOpOWDXi",
+      "email": "lanhnt@dhhp.edu.vn",
+      "phone": "0936605893",
+      "full_name": "Nguyễn Thị Lanh",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:39:26.949Z"
+    },
+    {
+      "id": 16,
+      "username": "gv_luanpn",
+      "password": "$2b$10$wq3xHv.LDZa4iMvCz0YHYObbRT7646AuwSMsSONrk0FXL048yrzEu",
+      "email": "luanpn@dhhp.edu.vn",
+      "phone": "0943009698",
+      "full_name": "Phạm Nghĩa Luân",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:40:25.662Z"
+    },
+    {
+      "id": 17,
+      "username": "gv_mainth",
+      "password": "$2b$10$SfjzRcNOJQ.sBMGLeqYyBuTSK3nEsF2kydFHgC1L4z01l8PZvz2XS",
+      "email": "Mainth@dhhp.edu.vn",
+      "phone": "0902219429",
+      "full_name": "Nguyễn Thị Hồng Mai",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:42:17.802Z"
+    },
+    {
+      "id": 18,
+      "username": "gv_minhln",
+      "password": "$2b$10$7z2hwYqMkpyriEdfLIunZOo.WZpigQHNb5Lww9hdxQHAUcYmQT4Yq",
+      "email": "minhln@dhhp.edu.vn",
+      "phone": "0936666664",
+      "full_name": "Lê Ngọc Minh",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:43:11.753Z"
+    },
+    {
+      "id": 19,
+      "username": "gv_ldn",
+      "password": "$2b$10$LXCnYRc52f7Zx9bUIYZog.wSW2tBNkmTA735NkFDCde5abFX9OBz2",
+      "email": "nguyenld@dhhp.edu.vn",
+      "phone": "0903236731",
+      "full_name": "Lê Đăng Nguyên",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:44:27.154Z"
+    },
+    {
+      "id": 20,
+      "username": "gv_nhuongld",
+      "password": "$2b$10$zGAkzmsEs8kb9JYGryJdqehV0ivbykrcVFSL72sCsbwKoMq6IB1bS",
+      "email": "nhuongld@dhhp.edu.vn",
+      "phone": "0901982883",
+      "full_name": "Lê Đắc Nhường",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:45:46.255Z"
+    },
+    {
+      "id": 21,
+      "username": "gv_niptt",
+      "password": "$2b$10$RcA84the1ryfznfPBhdOXup1Vt//x7mwA2VIP7lb4S0gaMGw4CmKm",
+      "email": "niptt@dhhp.edu.vn",
+      "phone": "",
+      "full_name": "Phạm Thị Thùy Ni",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:47:40.174Z"
+    },
+    {
+      "id": 22,
+      "username": "gv_quangnv",
+      "password": "$2b$10$.5g54np21sdDLptP8d4aPe63L9eJEfCAjYDule/M3hqC3lCeRaXSm",
+      "email": "quangnv@dhhp.edu.vn",
+      "phone": "0904746508",
+      "full_name": "Nguyễn Văn Quang",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:49:03.652Z"
+    },
+    {
+      "id": 23,
+      "username": "gv_quyennv",
+      "password": "$2b$10$fn.Iam5u2yFmfutdBNec3OsDcP4yX92V/vd3ECrTtePpfxudiPP.W",
+      "email": "quyennv@dhhp.edu.vn",
+      "phone": "0904815444",
+      "full_name": "Nguyễn Văn Quyền",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:50:08.625Z"
+    },
+    {
+      "id": 24,
+      "username": "gv_quynhbtt",
+      "password": "$2b$10$LbO5Na5abDu5AC/aTCCluern43vd218PTqeXq3AaBAXTPzIlGEjvq",
+      "email": "quynhbtt@dhhp.edu.vn",
+      "phone": "0912892992",
+      "full_name": "Bùi Thị Thúy Quỳnh",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:51:12.606Z"
+    },
+    {
+      "id": 25,
+      "username": "gv_vts",
+      "password": "$2b$10$l8QHrmrIIWUzkupsHrfvAuTaIbXDy9qQtT6TIC9jbMQUD4iB5KY6S",
+      "email": "sonvt@dhhp.edu.vn",
+      "phone": "0914491314",
+      "full_name": "Vũ Thị Sơn",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:52:28.219Z"
+    },
+    {
+      "id": 26,
+      "username": "gv_tambv",
+      "password": "$2b$10$ZlBPhboLzQoVT/96qE1YTOeStVyDQBMADJ65VW7ozGS31mJCQ0dHC",
+      "email": "tambv@dhhp.edu.vn",
+      "phone": "",
+      "full_name": "Bùi Văn Tâm",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:53:24.392Z"
+    },
+    {
+      "id": 27,
+      "username": "gv_qdt",
+      "password": "$2b$10$o2kB24F7tgko7KkvsRRD3u.4AQ2wbQIbyqoOO/GVhm5etPBd2rEja",
+      "email": "Thanhqd@dhhp.edu.vn",
+      "phone": "0382939198",
+      "full_name": "Quách Duy Thành",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:54:14.545Z"
+    },
+    {
+      "id": 28,
+      "username": "gv_thinhpt",
+      "password": "$2b$10$7nQS4FaMWMs5EPtL20kMV.LVso1zYE9L/iBA24WQJRVMLZemagmRy",
+      "email": "thinhpt@dhhp.edu.vn",
+      "phone": "",
+      "full_name": "Phạm Thị Thịnh",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:55:05.603Z"
+    },
+    {
+      "id": 29,
+      "username": "gv_thuynt",
+      "password": "$2b$10$KVWCtGJeSmH1LUfGe15hp.JTEkX0l7JeP7srQaDB1kWO5hR7v7M4m",
+      "email": "thuynt@dhhp.edu.vn",
+      "phone": "0978703899",
+      "full_name": "Nguyễn Thị Thúy",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:56:06.008Z"
+    },
+    {
+      "id": 30,
+      "username": "gv_tbt",
+      "password": "$2b$10$F6s29aQnZHR6EOslmbn4a.fUPO3npFhvYS61tgeBmV8pZ/l/A56he",
+      "email": "thuytb@dhhp.edu.vn",
+      "phone": "0837341866",
+      "full_name": "Trần Biên Thùy",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:56:57.868Z"
+    },
+    {
+      "id": 31,
+      "username": "gv_dnt",
+      "password": "$2b$10$pe1olf9BYdBWoxRzLpCyZOckpfApk5nScXXTZkvFrqQFs0igTClYi",
+      "email": "tudn@dhhp.edu.vn",
+      "phone": "0778316000",
+      "full_name": "Đào Ngọc Tú",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:57:47.945Z"
+    },
+    {
+      "id": 32,
+      "username": "gv_tuantq",
+      "password": "$2b$10$BZSedbpxok..fcGJfc.uOOJ/68nEhUhW1e84A9bSPbS0ffZ/SOwya",
+      "email": "tuantq@dhhp.edu.vn",
+      "phone": "0983089912",
+      "full_name": "Trần Quốc Tuấn",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T14:59:09.569Z"
+    },
+    {
+      "id": 33,
+      "username": "gv_viettran",
+      "password": "$2b$10$XhOfJ3inzMwq1byHMNGAMeKGyBMlFHOPbZHstbI/k.g80dcsw8406",
+      "email": "viett@dhhp.edu.vn",
+      "phone": "0989061233",
+      "full_name": "Trần Việt",
+      "role_id": 2,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T15:00:17.263Z"
+    },
+    {
+      "id": 34,
+      "username": "sv_haidt",
+      "password": "$2b$10$2yv3vFGZktOqz6pWi4ERtOhlUCidnkCYphPqg.5hQk76UfpuUPvDu",
+      "email": "daothanhhai@gmail.com",
+      "phone": "0586024324",
+      "full_name": "Đào Thanh Hải",
+      "role_id": 3,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T15:05:39.335Z"
+    },
+    {
+      "id": 35,
+      "username": "sv_hoanglt",
+      "password": "$2b$10$q82GOtK7V2fGJCHdjrybPez3VoVoEjAqMXEyOU4LTVBGBCoNVvdzW",
+      "email": "luongthanhhoang2005@gmail.com",
+      "phone": "0354993104",
+      "full_name": "Lương Thành Hoàng",
+      "role_id": 3,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T15:07:06.682Z"
+    },
+    {
+      "id": 36,
+      "username": "sv_dmh",
+      "password": "$2b$10$mM24By3pnKwDatVQiTdXfOBtD36.R5p937u2DClRtsOyKwzEyYFRK",
+      "email": "dominhhieu29072005@gmail.com",
+      "phone": "0936884082",
+      "full_name": "Đỗ Minh Hiếu",
+      "role_id": 3,
+      "status": "active",
+      "avatar": "default-avatar.png",
+      "created_at": "2026-07-05T15:09:33.485Z"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "user_id": 34,
+      "student_code": "233148201063",
+      "class_name": "CNTT2",
+      "major": "Công nghệ thông tin",
+      "gpa": 2.42,
+      "cohort": "K24"
+    },
+    {
+      "id": 2,
+      "user_id": 35,
+      "student_code": "233148201091",
+      "class_name": "CNTT2",
+      "major": "Công nghệ thông tin",
+      "gpa": 2.36,
+      "cohort": "K24"
+    },
+    {
+      "id": 3,
+      "user_id": 36,
+      "student_code": "233148201081",
+      "class_name": "CNTT2",
+      "major": "Công nghệ thông tin",
+      "gpa": 2.59,
+      "cohort": "K24"
+    }
+  ],
+  "lecturers": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "lecturer_code": "0268",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 2,
+      "user_id": 3,
+      "lecturer_code": "0207",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 3,
+      "user_id": 4,
+      "lecturer_code": "0218",
+      "academic_title": "Thạc sĩ",
+      "department": "Công nghệ phần mềm",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 4,
+      "user_id": 5,
+      "lecturer_code": "0117",
+      "academic_title": "Thạc sĩ",
+      "department": "Khoa học máy tính",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 5,
+      "user_id": 6,
+      "lecturer_code": "0210",
+      "academic_title": "Thạc sĩ",
+      "department": "Khoa học máy tính",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 6,
+      "user_id": 7,
+      "lecturer_code": "0221",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 7,
+      "user_id": 8,
+      "lecturer_code": "0206",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 8,
+      "user_id": 9,
+      "lecturer_code": "0220",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 9,
+      "user_id": 10,
+      "lecturer_code": "0214",
+      "academic_title": "Tiến Sỹ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 10,
+      "user_id": 11,
+      "lecturer_code": "0101",
+      "academic_title": "Thạc sĩ",
+      "department": "Mạng máy tính & Truyền thông",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 11,
+      "user_id": 12,
+      "lecturer_code": "0208",
+      "academic_title": "Tiến Sỹ",
+      "department": "Khoa học máy tính",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 12,
+      "user_id": 13,
+      "lecturer_code": "0046",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 13,
+      "user_id": 14,
+      "lecturer_code": "0815",
+      "academic_title": "Thạc sĩ",
+      "department": "Công nghệ phần mềm",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 14,
+      "user_id": 15,
+      "lecturer_code": "0974",
+      "academic_title": "Thạc sĩ",
+      "department": "Khoa học máy tính",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 15,
+      "user_id": 16,
+      "lecturer_code": "0124",
+      "academic_title": "Tiến Sỹ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 16,
+      "user_id": 17,
+      "lecturer_code": "0961",
+      "academic_title": "Thạc sĩ",
+      "department": "Mạng máy tính & Truyền thông",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 17,
+      "user_id": 18,
+      "lecturer_code": "0217",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 18,
+      "user_id": 19,
+      "lecturer_code": "0690",
+      "academic_title": "Tiến Sỹ",
+      "department": "Khoa học máy tính",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 19,
+      "user_id": 20,
+      "lecturer_code": "0107",
+      "academic_title": "PGS.TS",
+      "department": "Công nghệ phần mềm",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 20,
+      "user_id": 21,
+      "lecturer_code": "0969",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 21,
+      "user_id": 22,
+      "lecturer_code": "0952",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 22,
+      "user_id": 23,
+      "lecturer_code": "0056",
+      "academic_title": "Tiến Sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 23,
+      "user_id": 24,
+      "lecturer_code": "0212",
+      "academic_title": "Thạc sĩ",
+      "department": "Công nghệ phần mềm",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 24,
+      "user_id": 25,
+      "lecturer_code": "0219",
+      "academic_title": "Thạc sĩ",
+      "department": "Công nghệ phần mềm",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 25,
+      "user_id": 26,
+      "lecturer_code": "0992",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 26,
+      "user_id": 27,
+      "lecturer_code": "0104",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 27,
+      "user_id": 28,
+      "lecturer_code": "0970",
+      "academic_title": "Thạc sĩ",
+      "department": "Hệ thống thông tin",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 28,
+      "user_id": 29,
+      "lecturer_code": "0225",
+      "academic_title": "Thạc sĩ",
+      "department": "Công nghệ phần mềm",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 29,
+      "user_id": 30,
+      "lecturer_code": "0963",
+      "academic_title": "Thạc sĩ",
+      "department": "Khoa học máy tính",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 30,
+      "user_id": 31,
+      "lecturer_code": "0223",
+      "academic_title": "Thạc sĩ",
+      "department": "Mạng máy tính & Truyền thông",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 31,
+      "user_id": 32,
+      "lecturer_code": "0209",
+      "academic_title": "Thạc sĩ",
+      "department": "Công nghệ phần mềm",
+      "max_thesis_slots": 5
+    },
+    {
+      "id": 32,
+      "user_id": 33,
+      "lecturer_code": "0222",
+      "academic_title": "Thạc sĩ",
+      "department": "Khoa học máy tính",
+      "max_thesis_slots": 5
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "topic_name": "Hệ thống gợi ý đề tài tốt nghiệp bằng AI",
+      "description": "Dựa trên kỹ năng, sở thích, điểm học tập để đề xuất đề tài phù hợp.",
+      "requirements": "",
+      "lecturer_id": 19,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:14:15.601Z"
+    },
+    {
+      "id": 2,
+      "topic_name": "Ứng dụng AI nhận diện biển số xe cho bãi gửi xe",
+      "description": "Nhận diện biển số, ghi thời gian vào/ra, tính phí gửi xe.",
+      "requirements": "",
+      "lecturer_id": 19,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:14:39.986Z"
+    },
+    {
+      "id": 3,
+      "topic_name": "Website quản lý sự kiện trong trường đại học",
+      "description": "Đăng ký sự kiện, điểm danh QR, quản lý người tham gia, thống kê.",
+      "requirements": "có kiến thức cơ bản về lập trình website",
+      "lecturer_id": 19,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:15:21.160Z"
+    },
+    {
+      "id": 4,
+      "topic_name": "Ứng dụng blockchain quản lý văn bằng, chứng chỉ số",
+      "description": "Lưu trữ mã xác thực văn bằng, hỗ trợ kiểm tra tính hợp lệ.",
+      "requirements": "",
+      "lecturer_id": 5,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:19:05.769Z"
+    },
+    {
+      "id": 5,
+      "topic_name": "Hệ thống bỏ phiếu trực tuyến sử dụng blockchain",
+      "description": "Đảm bảo minh bạch, chống sửa đổi phiếu, kiểm tra kết quả công khai.",
+      "requirements": "",
+      "lecturer_id": 5,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:19:27.928Z"
+    },
+    {
+      "id": 6,
+      "topic_name": "Blockchain quản lý chuỗi cung ứng nông sản",
+      "description": "Theo dõi nguồn gốc sản phẩm từ sản xuất, vận chuyển đến tiêu thụ.",
+      "requirements": "",
+      "lecturer_id": 5,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:19:50.027Z"
+    },
+    {
+      "id": 7,
+      "topic_name": "Ứng dụng AI phân loại cảm xúc từ bình luận mạng xã hội",
+      "description": "Phân tích bình luận tích cực, tiêu cực, trung lập cho sản phẩm/dịch vụ.",
+      "requirements": "",
+      "lecturer_id": 14,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:20:47.927Z"
+    },
+    {
+      "id": 8,
+      "topic_name": "Ứng dụng AI nhận diện khuôn mặt điểm danh sinh viên",
+      "description": "Sử dụng camera để nhận diện sinh viên và ghi nhận điểm danh tự động.",
+      "requirements": "",
+      "lecturer_id": 14,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:21:35.719Z"
+    },
+    {
+      "id": 9,
+      "topic_name": "Ứng dụng AI phát hiện đạo văn trong báo cáo đồ án",
+      "description": "So sánh văn bản, phát hiện trùng lặp, sinh báo cáo tỷ lệ tương đồng.",
+      "requirements": "có kiến thức cơ bản về xử lý hình ảnh\n",
+      "lecturer_id": 14,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:24:05.789Z"
+    },
+    {
+      "id": 10,
+      "topic_name": "Hệ thống quản lý bán hàng cho cửa hàng nhỏ",
+      "description": "Quản lý sản phẩm, đơn hàng, khách hàng, tồn kho, doanh thu.",
+      "requirements": "",
+      "lecturer_id": 16,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:25:09.114Z"
+    },
+    {
+      "id": 11,
+      "topic_name": "Website giới thiệu và bán sản phẩm OCOP địa phương",
+      "description": "Hiển thị sản phẩm, giỏ hàng, đặt hàng, thanh toán, quản lý nhà cung cấp.",
+      "requirements": "",
+      "lecturer_id": 30,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:26:24.862Z"
+    },
+    {
+      "id": 12,
+      "topic_name": "Website đặt lịch khám bệnh trực tuyến",
+      "description": "Bệnh nhân đặt lịch, chọn bác sĩ, nhận thông báo, quản lý hồ sơ khám.",
+      "requirements": "",
+      "lecturer_id": 13,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:27:05.434Z"
+    },
+    {
+      "id": 13,
+      "topic_name": "Xây dựng phần mềm hỗ trợ làm phim hoạt hình 2D + <Tên phim hoạt hình>",
+      "description": "Tìm hiểu cơ chế cho phép tạo nhân vật, khung hình, chuyển động cơ bản và xuất video. Ứng dụng tạo phim cụ thể",
+      "requirements": "",
+      "lecturer_id": 13,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:27:27.224Z"
+    },
+    {
+      "id": 14,
+      "topic_name": "Ứng dụng tạo storyboard cho phim hoạt hình",
+      "description": "Hỗ trợ vẽ/cấu trúc phân cảnh, thêm lời thoại, ghi chú, thời lượng cảnh. Ứng dụng tạo phim cụ thể",
+      "requirements": "",
+      "lecturer_id": 13,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:27:42.368Z"
+    },
+    {
+      "id": 15,
+      "topic_name": "Website quản lý quy trình sản xuất phim hoạt hình",
+      "description": "Quản lý kịch bản, nhân sự, tiến độ, phân cảnh, tài nguyên hình ảnh/âm thanh.",
+      "requirements": "",
+      "lecturer_id": 13,
+      "academic_term_id": 2,
+      "max_students": 1,
+      "status": "approved",
+      "created_at": "2026-07-05T15:28:11.829Z"
+    }
+  ],
+  "topic_registrations": [
+    {
+      "id": 1,
+      "student_id": 1,
+      "topic_id": 8,
+      "registration_date": "2026-07-05T15:40:19.221Z",
+      "status": "approved",
+      "remarks": null,
+      "reviewer_id": null
+    }
+  ],
+  "progress_reports": [
+    {
+      "id": 1,
+      "registration_id": 1,
+      "week_number": 15,
+      "report_title": "Báo cáo Tuần 15",
+      "completed_work": "Đủ sản phẩm và các chức năng chi tiết cho sản phẩm",
+      "next_plan": "hoàn thành báo cáo đồ án tốt nghiệp và slide",
+      "difficulties": "",
+      "progress_percentage": 99,
+      "submission_date": "2026-07-05T16:30:17.465Z",
+      "status": "reviewed",
+      "feedback": "Em hoàn thành tốt!",
+      "feedback_date": "2026-07-05T16:31:32.288Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": 1,
+      "registration_id": 1,
+      "document_type": "final_report",
+      "file_name": "233148201063_DaoThanhHai_BaoCao.pdf",
+      "file_path": "/uploads/final_report/233148201063_DaoThanhHai_BaoCao_1783268136986.pdf",
+      "file_size": 2425183,
+      "uploaded_by": 34,
+      "uploaded_at": "2026-07-05T16:15:37.015Z"
+    }
+  ],
+  "committees": [
+    {
+      "id": 1,
+      "committee_name": "Hội đồng 1 - 6/7/2026 - 303 B5",
+      "academic_term_id": 2,
+      "defense_date": "2026-06-30",
+      "location": "Chưa xác định",
+      "status": "active"
+    }
+  ],
+  "committee_members": [
+    {
+      "id": 1,
+      "committee_id": 1,
+      "lecturer_id": 11,
+      "role_in_committee": "president"
+    },
+    {
+      "id": 2,
+      "committee_id": 1,
+      "lecturer_id": 14,
+      "role_in_committee": "secretary"
+    },
+    {
+      "id": 3,
+      "committee_id": 1,
+      "lecturer_id": 2,
+      "role_in_committee": "reviewer"
+    }
+  ],
+  "defense_schedules": [
+    {
+      "id": 1,
+      "committee_id": 1,
+      "registration_id": 1,
+      "start_time": "11:00",
+      "end_time": "11:30",
+      "status": "scheduled"
+    }
+  ],
+  "scores": [
+    {
+      "id": 1,
+      "registration_id": 1,
+      "grader_id": 1,
+      "grade_type": "president",
+      "score": 8,
+      "remarks": "",
+      "graded_at": "2026-07-05T16:20:14.133Z"
+    },
+    {
+      "id": 2,
+      "registration_id": 1,
+      "grader_id": 1,
+      "grade_type": "reviewer",
+      "score": 8,
+      "remarks": "",
+      "graded_at": "2026-07-05T16:20:14.133Z"
+    },
+    {
+      "id": 3,
+      "registration_id": 1,
+      "grader_id": 1,
+      "grade_type": "secretary",
+      "score": 8,
+      "remarks": "tốt",
+      "graded_at": "2026-07-05T16:20:14.133Z"
+    },
+    {
+      "id": 4,
+      "registration_id": 1,
+      "grader_id": 1,
+      "grade_type": "final",
+      "score": 8,
+      "remarks": "tốt",
+      "graded_at": "2026-07-05T16:20:14.133Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "sender_id": 1,
+      "receiver_id": null,
+      "title": "Khởi động đợt đăng ký đề tài Đồ án tốt nghiệp Học kỳ 2",
+      "content": "Khoa CNTT thông báo bắt đầu nhận đăng ký đề tài đồ án tốt nghiệp HK2 (2025-2026). Đề nghị các bạn sinh viên đủ điều kiện tiến hành xem danh sách và đăng ký kịp thời hạn.",
+      "notification_type": "system",
+      "is_read": 0,
+      "created_at": "2026-02-05T08:00:00Z"
+    }
+  ],
+  "settings": [
+    {
+      "id": 1,
+      "setting_key": "department_name",
+      "setting_value": "Khoa Công nghệ thông tin",
+      "description": "Tên đơn vị quản lý đào tạo"
+    },
+    {
+      "id": 2,
+      "setting_key": "university_name",
+      "setting_value": "Trường Đại học Công nghệ",
+      "description": "Tên trường đại học chủ quản"
+    },
+    {
+      "id": 3,
+      "setting_key": "max_upload_size_mb",
+      "setting_value": "25",
+      "description": "Dung lượng file tối đa cho phép upload lên hệ thống (MB)"
+    },
+    {
+      "id": 4,
+      "setting_key": "allowed_extensions",
+      "setting_value": "pdf,docx,pptx,zip,rar,mp4",
+      "description": "Các định dạng file hợp lệ được phép upload"
+    }
+  ]
+}
